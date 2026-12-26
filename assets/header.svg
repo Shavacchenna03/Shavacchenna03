@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Shavac Chenna — GitHub Profile Banner</title>
+  <desc id="banner-desc">Shavac Chenna, Computer Engineering student building AI agents, web apps, and data analytics projects.</desc>
+
+  <defs>
+    <!-- Base deep indigo-slate gradient (crisp on both light and dark GitHub backgrounds) -->
+    <linearGradient id="bg-base" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="48%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0C243C" />
+    </linearGradient>
+
+    <!-- Colorful aurora radial glows -->
+    <radialGradient id="glow-violet" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-cyan" cx="88%" cy="82%" r="46%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.68" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-coral" cx="16%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#EC4899" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-amber" cx="56%" cy="8%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Accent ribbon bar along top edge -->
+    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F43F5E" />
+      <stop offset="32%" stop-color="#F59E0B" />
+      <stop offset="66%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <!-- Name highlight gradient -->
+    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#C4B5FD" />
+    </linearGradient>
+
+    <!-- Right-side node artwork gradient -->
+    <linearGradient id="ring-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.45" />
+    </linearGradient>
+
+    <!-- Subtle dot grid pattern -->
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#FFFFFF" fill-opacity="0.09" />
+    </pattern>
+
+    <!-- Clip rounded card -->
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="840" height="240" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base + Aurora Glows -->
+    <rect width="840" height="240" fill="url(#bg-base)" />
+    <rect width="840" height="240" fill="url(#glow-violet)" />
+    <rect width="840" height="240" fill="url(#glow-cyan)" />
+    <rect width="840" height="240" fill="url(#glow-coral)" />
+    <rect width="840" height="240" fill="url(#glow-amber)" />
+    <rect width="840" height="240" fill="url(#dot-grid)" />
+
+    <!-- Top colorful accent bar -->
+    <rect x="0" y="0" width="840" height="5" fill="url(#top-accent)" />
+
+    <!-- Right-side minimalist constellation / systems motif (x: 570..815) -->
+    <g fill="none">
+      <!-- Concentric subtle rings -->
+      <circle cx="702" cy="122" r="96" stroke="url(#ring-grad)" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="4 6" />
+      <circle cx="702" cy="122" r="64" stroke="#E2E8F0" stroke-width="1" stroke-opacity="0.16" />
+      <circle cx="702" cy="122" r="32" stroke="#22D3EE" stroke-width="1.2" stroke-opacity="0.35" />
+
+      <!-- Connector edges -->
+      <line x1="628" y1="74" x2="702" y2="122" stroke="#C4B5FD" stroke-width="1.5" stroke-opacity="0.5" />
+      <line x1="774" y1="68" x2="702" y2="122" stroke="#67E8F9" stroke-width="1.5" stroke-opacity="0.5" />
+      <line x1="782" y1="164" x2="702" y2="122" stroke="#FDA4AF" stroke-width="1.5" stroke-opacity="0.48" />
+      <line x1="640" y1="180" x2="702" y2="122" stroke="#FCD34D" stroke-width="1.5" stroke-opacity="0.45" />
+      <line x1="628" y1="74" x2="774" y2="68" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.18" />
+      <line x1="774" y1="68" x2="782" y2="164" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.18" />
+      <line x1="782" y1="164" x2="640" y2="180" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.18" />
+      <line x1="640" y1="180" x2="606" y2="126" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.16" />
+      <line x1="606" y1="126" x2="628" y2="74" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.16" />
+    </g>
+
+    <!-- Stylized nodes -->
+    <!-- Center hub (soft code / spark diamond inside) -->
+    <circle cx="702" cy="122" r="20" fill="#1E1B4B" fill-opacity="0.88" stroke="#A78BFA" stroke-width="2" />
+    <path d="M696 116 L690 122 L696 128 M708 116 L714 122 L708 128 M704 113 L700 131"
+          fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Satellite nodes -->
+    <circle cx="628" cy="74" r="9" fill="#0F172A" stroke="#A78BFA" stroke-width="2.2" />
+    <circle cx="628" cy="74" r="3" fill="#C4B5FD" />
+
+    <circle cx="774" cy="68" r="10" fill="#0F172A" stroke="#22D3EE" stroke-width="2.2" />
+    <circle cx="774" cy="68" r="3.5" fill="#67E8F9" />
+
+    <circle cx="782" cy="164" r="8.5" fill="#0F172A" stroke="#FB7185" stroke-width="2.2" />
+    <circle cx="782" cy="164" r="3" fill="#FDA4AF" />
+
+    <circle cx="640" cy="180" r="8.5" fill="#0F172A" stroke="#FBBF24" stroke-width="2.2" />
+    <circle cx="640" cy="180" r="3" fill="#FDE68A" />
+
+    <circle cx="606" cy="126" r="5.5" fill="#34D399" fill-opacity="0.9" />
+
+    <!-- Handle pill -->
+    <g>
+      <rect x="48" y="34" width="164" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" />
+      <circle cx="64" cy="48" r="4" fill="#34D399" />
+      <text x="76" y="52.5"
+            font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+            font-size="12.5" font-weight="600" fill="#E2E8F0">@Shavacchenna03</text>
+    </g>
+
+    <!-- Main heading -->
+    <text x="48" y="114"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+          font-size="52" font-weight="800" letter-spacing="-0.8" fill="url(#name-grad)">Shavac Chenna</text>
+
+    <!-- Subtitle -->
+    <text x="48" y="148"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+          font-size="18.5" font-weight="400" fill="#CBD5E1">Computer Engineering student · AI agents, web apps &amp; analytics</text>
+
+    <!-- Topic pills (exact widths, generous gaps) -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
+       font-size="13" font-weight="600" fill="#F8FAFC">
+      <!-- Pill 1: AI Agents -->
+      <rect x="48" y="172" width="106" height="30" rx="15" fill="#8B5CF6" fill-opacity="0.22" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="65" cy="187" r="4" fill="#C4B5FD" />
+      <text x="76" y="191.5">AI Agents</text>
+
+      <!-- Pill 2: Full-Stack Web -->
+      <rect x="166" y="172" width="136" height="30" rx="15" fill="#06B6D4" fill-opacity="0.20" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="183" cy="187" r="4" fill="#67E8F9" />
+      <text x="194" y="191.5">Full-Stack Web</text>
+
+      <!-- Pill 3: Data & Analytics -->
+      <rect x="314" y="172" width="144" height="30" rx="15" fill="#F59E0B" fill-opacity="0.20" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1" />
+      <circle cx="331" cy="187" r="4" fill="#FDE68A" />
+      <text x="342" y="191.5">Data &amp; Analytics</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border visible in both light & dark mode -->
+  <rect x="0.75" y="0.75" width="838.5" height="238.5" rx="17.5" ry="17.5"
+        fill="none" stroke="#94A3B8" stroke-opacity="0.32" stroke-width="1.5" />
+</svg>
